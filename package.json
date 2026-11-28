@@ -1,0 +1,29 @@
+{
+  "name": "adivo-comic",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:api": "set -a; . ./.env.local; set +a; VERCEL_DEV_PORT=3100 cargo run --bin adivo-api",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "check:api": "cargo check --bin adivo-api"
+  },
+  "dependencies": {
+    "firebase": "^13.4.0",
+    "lucide-react": "^1.88.0",
+    "next": "^16.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.32",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "eslint": "^10.16.0",
+    "eslint-config-next": "^16.5.0",
+    "typescript": "^7.0.2"
+  }
+}
